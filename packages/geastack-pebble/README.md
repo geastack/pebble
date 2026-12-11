@@ -45,10 +45,10 @@ The package installs its native framework dependencies automatically.
   build finds `ld.lld` on `PATH` or under `/usr/lib/llvm-<version>/bin`, and
   stops without it.
 - Node.js 22 or later for `@geastack/cli`.
-- `@geastack/core` 0.1.53 or later (the peer dependency) and the engine, host,
-  elements and geaos packages
+- `@geastack/core` 0.1.53 or later (the peer dependency) and the engine, host
+  and elements packages
   installed automatically (they resolve from the app or Pebble package; `GEA_CORE`
-  and `GEA_{HOST,ENGINE,ELEMENTS,GEAOS_PACKAGE}_DIR` override them).
+  and `GEA_{HOST,ENGINE,ELEMENTS}_DIR` override them).
 - `GEA_GEATSC_BIN` can point the build at a specific compiler `dist/cli.js`.
 
 In a GeaStack development checkout, Pebble automatically uses the sibling
