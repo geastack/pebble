@@ -41,7 +41,7 @@ done
 APP_DIR="$(cd "$APP_DIR" && pwd)"
 
 # The framework comes from the app's own dependencies, as for every other
-# target: @geastack/core and the engine, host, elements and geaos packages
+# target: @geastack/core and the engine, host and elements packages
 # installed beside it.
 resolve_package() {
 	node -e 'try { console.log(require("path").dirname(require.resolve(process.argv[1] + "/package.json", { paths: [process.argv[3], process.argv[2]] }))) } catch { console.error("build-pebble: cannot resolve " + process.argv[1] + " (run npm install in the app)"); process.exit(1) }' "$1" "$APP_DIR" "$HERE"
@@ -51,7 +51,6 @@ GEA_CORE="${GEA_CORE:-$(resolve_package @geastack/core)}"
 GEA_HOST_DIR="${GEA_HOST_DIR:-$(resolve_package @geastack/host)}"
 GEA_ENGINE_DIR="${GEA_ENGINE_DIR:-$(resolve_package @geastack/engine)}"
 GEA_ELEMENTS_DIR="${GEA_ELEMENTS_DIR:-$(resolve_package @geastack/elements)}"
-GEA_GEAOS_PACKAGE_DIR="${GEA_GEAOS_PACKAGE_DIR:-$(resolve_package @geastack/geaos)}"
 
 APP_ID="$(node -e 'const p=require(process.argv[1]); console.log((p.gea&&p.gea.id)||p.name.replace(/^@[^/]+\//,""))' "$APP_DIR/package.json")"
 APP_NAME="$(node -e 'const p=require(process.argv[1]); console.log((p.gea&&p.gea.name)||process.argv[2])' "$APP_DIR/package.json" "$APP_ID")"
@@ -143,7 +142,6 @@ COMMON_FLAGS=(
 	-I"$GEA_HOST_DIR/include" -I"$GEA_HOST_DIR"
 	-I"$GEA_ENGINE_DIR" -I"$GEA_ENGINE_DIR/ui"
 	-I"$GEA_ELEMENTS_DIR" -I"$GEA_ELEMENTS_DIR/ui"
-	-I"$GEA_GEAOS_PACKAGE_DIR"
 )
 # GEA_PEBBLE_ALLOC_TRACE=1 logs every heap allocation with its program call
 # sites (pebble_support.cpp), for tools/heap-report.mjs.
