@@ -1,6 +1,6 @@
 {
   "name": "@geastack/pebble",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "The Pebble target for Gea apps: builds a TSX app into an installable .pbw for Pebble Time 2 (emery), no firmware changes.",
   "license": "Apache-2.0",
   "repository": {
@@ -21,9 +21,9 @@
     "@geastack/core": ">=0.1.53"
   },
   "dependencies": {
-    "@geastack/elements": "^0.1.6",
-    "@geastack/engine": "^0.1.24",
-    "@geastack/host": "^0.1.23"
+    "@geastack/elements": "^0.1.10",
+    "@geastack/engine": "^0.1.60",
+    "@geastack/host": "^0.1.41"
   },
   "publishConfig": {
     "access": "public"
