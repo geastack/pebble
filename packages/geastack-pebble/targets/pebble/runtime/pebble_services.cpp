@@ -101,6 +101,7 @@ void DisplayBackend::epaperFullRefresh() {}
 void DisplayBackend::setEpaperGrayscale(bool) {}
 void DisplayBackend::setEpaperFullOnCover(bool) {}
 void DisplayBackend::setEpaperPixelDrive(bool) {}
+void DisplayBackend::setEpaperPixelDriveCleaning(double, double) {}
 void DisplayBackend::setVSync(bool) {}
 void DisplayBackend::setTextRasterCache(bool) {}
 void DisplayBackend::setTextSolidBackdrop(int) {}
