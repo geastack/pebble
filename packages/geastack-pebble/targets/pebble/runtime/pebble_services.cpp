@@ -100,6 +100,7 @@ void DisplayBackend::setEpaperRefreshConfig(double, double, double, const std::v
 void DisplayBackend::epaperFullRefresh() {}
 void DisplayBackend::setEpaperGrayscale(bool) {}
 void DisplayBackend::setEpaperFullOnCover(bool) {}
+void DisplayBackend::setEpaperPixelDrive(bool) {}
 void DisplayBackend::setVSync(bool) {}
 void DisplayBackend::setTextRasterCache(bool) {}
 void DisplayBackend::setTextSolidBackdrop(int) {}
