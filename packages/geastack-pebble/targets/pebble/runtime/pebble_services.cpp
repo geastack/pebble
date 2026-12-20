@@ -100,8 +100,10 @@ void DisplayBackend::setEpaperRefreshConfig(double, double, double, const std::v
 void DisplayBackend::epaperFullRefresh() {}
 void DisplayBackend::setEpaperGrayscale(bool) {}
 void DisplayBackend::setEpaperFullOnCover(bool) {}
+#if defined(GEA_HOST_HAS_EPAPER_PIXEL_DRIVE) && GEA_HOST_HAS_EPAPER_PIXEL_DRIVE
 void DisplayBackend::setEpaperPixelDrive(bool) {}
 void DisplayBackend::setEpaperPixelDriveCleaning(double, double) {}
+#endif
 void DisplayBackend::setVSync(bool) {}
 void DisplayBackend::setTextRasterCache(bool) {}
 void DisplayBackend::setTextSolidBackdrop(int) {}
