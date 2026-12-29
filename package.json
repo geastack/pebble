@@ -3,5 +3,8 @@
   "name": "geastack-pebble-repo",
   "version": "0.1.0",
   "private": true,
+  "scripts": {
+    "ci:test": "node --test test/host-services.mjs"
+  },
   "description": "The Pebble app target for geastack apps."
 }
